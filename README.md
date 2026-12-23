@@ -8,6 +8,7 @@ Full-stack developer with over 5 years in web development, working in TypeScript
 
 | Project | What it is | Built with |
 |---|---|---|
+| [**Omadeus**](https://omadeus.com) | AI workspace that brings a team’s tasks, chat and calls into one inbox. I led the rebuild of its client at Xeba Technologies: video calls, real-time chat, voice AI and call transcription | React 19, TypeScript, Node.js, WebSockets, Capacitor |
 | [Bean Circle](https://beancircle-front.vercel.app) ([front](https://github.com/Devenio/beancircle-front), [API](https://github.com/Devenio/beancircle-api)) | Community app for cafés in Persian and English, with real-time messaging | Next.js, NestJS, Prisma, Socket.IO, Redis |
 | [WikiProp](https://wikiprop.com) ([API](https://github.com/Devenio/wikiprop-backend)) | Prop firm review platform with moderation, payments and notifications | NestJS, TypeORM, PostgreSQL, RabbitMQ |
 | [Kadoos](https://kadoos.vercel.app) ([code](https://github.com/Devenio/kadoos)) | Appointment booking for barbershops | Next.js, NestJS, Prisma, PostgreSQL |
