@@ -1,18 +1,22 @@
-### Hi there 👋
+# Nima Shahbazi
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Devenio&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
+Full-stack developer with over 5 years in web development, working in TypeScript from the interface to the API, database and deployment.
 
-<!--
-**Devenio/Devenio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Portfolio](https://nexa-studio-sand.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nima-shahbazi/)
 
-Here are some ideas to get you started:
+### Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Built with |
+|---|---|---|
+| [Bean Circle](https://beancircle-front.vercel.app) ([front](https://github.com/Devenio/beancircle-front), [API](https://github.com/Devenio/beancircle-api)) | Community app for cafés in Persian and English, with real-time messaging | Next.js, NestJS, Prisma, Socket.IO, Redis |
+| [WikiProp](https://wikiprop.com) ([API](https://github.com/Devenio/wikiprop-backend)) | Prop firm review platform with moderation, payments and notifications | NestJS, TypeORM, PostgreSQL, RabbitMQ |
+| [Kadoos](https://kadoos.vercel.app) ([code](https://github.com/Devenio/kadoos)) | Appointment booking for barbershops | Next.js, NestJS, Prisma, PostgreSQL |
+| [Nexa](https://nexa-builder-henna.vercel.app) | Website builder in Persian with a block editor and one-click publishing | Next.js, Drizzle, PostgreSQL, Claude API |
+| [AppAtlas](https://github.com/Devenio/appatlas) | MCP server that lets AI agents search 3,020 iOS apps for design research | Python, SQLite |
+| [Bongo](https://github.com/Devenio/bongo) | Claude skill that chaos-tests code changes and reports only the bugs it can prove | JavaScript |
+
+### Tools I use
+
+**Front end:** React, Next.js, Vue, Nuxt, Tailwind CSS  
+**Back end:** Node.js, NestJS, PostgreSQL, Redis, RabbitMQ  
+**Delivery:** Docker, GitHub Actions, Nginx, Vercel
